@@ -60,7 +60,7 @@ public class ProxyService {
     private URI buildUri(String baseUrl, String path, MultiValueMap<String, String> queryParams) {
         String cleanPath = cleanPath(path);
         return UriComponentsBuilder
-                .fromHttpUrl(baseUrl)
+                .fromUriString(baseUrl)
                 .path(cleanPath)
                 .queryParams(queryParams)
                 .build(true)
